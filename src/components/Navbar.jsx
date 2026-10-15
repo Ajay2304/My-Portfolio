@@ -67,7 +67,9 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="mailto:kallaguntaajaykumar@gmail.com"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=kallaguntaajaykumar@gmail.com"
+          target="_blank"
+          rel="noreferrer"
           className="hidden lg:inline-flex btn-primary text-xs py-2.5 px-6"
         >
           <span className="flex items-center gap-2">
@@ -75,7 +77,7 @@ export default function Navbar() {
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
             </svg>
-            Download CV
+            Hire Me
           </span>
         </a>
 
@@ -122,8 +124,13 @@ export default function Navbar() {
                     {link}
                   </motion.a>
                 ))}
-                <a href="mailto:kallaguntaajaykumar@gmail.com" className="btn-primary mt-4 w-full text-center">
-                  <span>Download CV</span>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=kallaguntaajaykumar@gmail.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-primary mt-4 w-full text-center"
+                >
+                  <span>Hire Me</span>
                 </a>
               </div>
             </div>
